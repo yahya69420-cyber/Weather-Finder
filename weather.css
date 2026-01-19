@@ -1,0 +1,26 @@
+.weather-container {
+    text-align: center;
+    margin: 20px;
+}
+
+h2 {
+    color: #333;
+}
+
+h1 {
+    font-size: 48px;
+    color: #ff6347;
+}
+
+p {
+    font-size: 18px;
+    color: #555;
+}
+
+#weather-result {
+    background-color: #f0f8ff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    display: inline-block;
+}
